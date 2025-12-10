@@ -1,0 +1,11 @@
+C:\Microcom\sisapi-template\bin\Release\net9.0\sisapi-template.deps.json
+C:\Microcom\sisapi-template\bin\Release\net9.0\sisapi-template.dll
+C:\Microcom\sisapi-template\bin\Release\net9.0\sisapi-template.pdb
+C:\Microcom\sisapi-template\obj\Release\net9.0\sisapi-template.GeneratedMSBuildEditorConfig.editorconfig
+C:\Microcom\sisapi-template\obj\Release\net9.0\sisapi-template.AssemblyInfoInputs.cache
+C:\Microcom\sisapi-template\obj\Release\net9.0\sisapi-template.AssemblyInfo.cs
+C:\Microcom\sisapi-template\obj\Release\net9.0\sisapi-template.csproj.CoreCompileInputs.cache
+C:\Microcom\sisapi-template\obj\Release\net9.0\sisapi-template.dll
+C:\Microcom\sisapi-template\obj\Release\net9.0\refint\sisapi-template.dll
+C:\Microcom\sisapi-template\obj\Release\net9.0\sisapi-template.pdb
+C:\Microcom\sisapi-template\obj\Release\net9.0\ref\sisapi-template.dll

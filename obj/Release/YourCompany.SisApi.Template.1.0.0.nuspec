@@ -1,0 +1,110 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>YourCompany.SisApi.Template</id>
+    <version>1.0.0</version>
+    <title>SIS API Template</title>
+    <authors>Your Name</authors>
+    <description>Template with Auth and Access</description>
+    <tags>dotnet-new templates web api</tags>
+    <packageTypes>
+      <packageType name="Template" />
+    </packageTypes>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net9.0" />
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Microcom\sisapi-template\content\.gitignore" target="content\content\.gitignore" />
+    <file src="C:\Microcom\sisapi-template\content\.idea\.idea.sisapi\.idea\.gitignore" target="content\content\.idea\.idea.sisapi\.idea\.gitignore" />
+    <file src="C:\Microcom\sisapi-template\content\.idea\.idea.sisapi\.idea\copilot.data.migration.agent.xml" target="content\content\.idea\.idea.sisapi\.idea\copilot.data.migration.agent.xml" />
+    <file src="C:\Microcom\sisapi-template\content\.idea\.idea.sisapi\.idea\copilot.data.migration.ask.xml" target="content\content\.idea\.idea.sisapi\.idea\copilot.data.migration.ask.xml" />
+    <file src="C:\Microcom\sisapi-template\content\.idea\.idea.sisapi\.idea\copilot.data.migration.ask2agent.xml" target="content\content\.idea\.idea.sisapi\.idea\copilot.data.migration.ask2agent.xml" />
+    <file src="C:\Microcom\sisapi-template\content\.idea\.idea.sisapi\.idea\copilot.data.migration.edit.xml" target="content\content\.idea\.idea.sisapi\.idea\copilot.data.migration.edit.xml" />
+    <file src="C:\Microcom\sisapi-template\content\.idea\.idea.sisapi\.idea\indexLayout.xml" target="content\content\.idea\.idea.sisapi\.idea\indexLayout.xml" />
+    <file src="C:\Microcom\sisapi-template\content\.idea\.idea.sisapi\.idea\projectSettingsUpdater.xml" target="content\content\.idea\.idea.sisapi\.idea\projectSettingsUpdater.xml" />
+    <file src="C:\Microcom\sisapi-template\content\.idea\.idea.sisapi\.idea\vcs.xml" target="content\content\.idea\.idea.sisapi\.idea\vcs.xml" />
+    <file src="C:\Microcom\sisapi-template\content\.idea\.idea.sisapi\.idea\workspace.xml" target="content\content\.idea\.idea.sisapi\.idea\workspace.xml" />
+    <file src="C:\Microcom\sisapi-template\content\nupkg\sisapi.application.1.0.0.nupkg" target="content\content\nupkg\sisapi.application.1.0.0.nupkg" />
+    <file src="C:\Microcom\sisapi-template\content\nupkg\sisapi.domain.1.0.0.nupkg" target="content\content\nupkg\sisapi.domain.1.0.0.nupkg" />
+    <file src="C:\Microcom\sisapi-template\content\nupkg\sisapi.infrastructure.1.0.0.nupkg" target="content\content\nupkg\sisapi.infrastructure.1.0.0.nupkg" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.application\Contracts\IAuthService.cs" target="content\content\sisapi.application\Contracts\IAuthService.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.application\Contracts\ICompanyService.cs" target="content\content\sisapi.application\Contracts\ICompanyService.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.application\Contracts\IJwtService.cs" target="content\content\sisapi.application\Contracts\IJwtService.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.application\Contracts\IPermissionService.cs" target="content\content\sisapi.application\Contracts\IPermissionService.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.application\Contracts\IRolePermissionService.cs" target="content\content\sisapi.application\Contracts\IRolePermissionService.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.application\Contracts\IRoleService.cs" target="content\content\sisapi.application\Contracts\IRoleService.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.application\Contracts\IUserService.cs" target="content\content\sisapi.application\Contracts\IUserService.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.application\Implementations\AuthService.cs" target="content\content\sisapi.application\Implementations\AuthService.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.application\Implementations\CompanyService.cs" target="content\content\sisapi.application\Implementations\CompanyService.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.application\Implementations\JwtService.cs" target="content\content\sisapi.application\Implementations\JwtService.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.application\Implementations\PermissionService.cs" target="content\content\sisapi.application\Implementations\PermissionService.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.application\Implementations\RolePermissionService.cs" target="content\content\sisapi.application\Implementations\RolePermissionService.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.application\Implementations\RoleService.cs" target="content\content\sisapi.application\Implementations\RoleService.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.application\Implementations\UserService.cs" target="content\content\sisapi.application\Implementations\UserService.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.application\sisapi.application.csproj" target="content\content\sisapi.application\sisapi.application.csproj" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.domain\Dtos\Auth\AuthResponseDto.cs" target="content\content\sisapi.domain\Dtos\Auth\AuthResponseDto.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.domain\Dtos\Auth\LoginRequestDto.cs" target="content\content\sisapi.domain\Dtos\Auth\LoginRequestDto.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.domain\Dtos\Auth\RefreshTokenRequestDto.cs" target="content\content\sisapi.domain\Dtos\Auth\RefreshTokenRequestDto.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.domain\Dtos\Auth\RegisterRequestDto.cs" target="content\content\sisapi.domain\Dtos\Auth\RegisterRequestDto.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.domain\Dtos\Common\ApiResponseDto.cs" target="content\content\sisapi.domain\Dtos\Common\ApiResponseDto.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.domain\Dtos\Common\PaginatedResponseDto.cs" target="content\content\sisapi.domain\Dtos\Common\PaginatedResponseDto.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.domain\Dtos\Common\PaginationRequestDto.cs" target="content\content\sisapi.domain\Dtos\Common\PaginationRequestDto.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.domain\Dtos\Company\CompanyDto.cs" target="content\content\sisapi.domain\Dtos\Company\CompanyDto.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.domain\Dtos\Company\CreateCompanyDto.cs" target="content\content\sisapi.domain\Dtos\Company\CreateCompanyDto.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.domain\Dtos\Company\UpdateCompanyDto.cs" target="content\content\sisapi.domain\Dtos\Company\UpdateCompanyDto.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.domain\Dtos\Permission\CreatePermissionDto.cs" target="content\content\sisapi.domain\Dtos\Permission\CreatePermissionDto.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.domain\Dtos\Permission\PermissionDto.cs" target="content\content\sisapi.domain\Dtos\Permission\PermissionDto.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.domain\Dtos\Permission\PermissionFilterDto.cs" target="content\content\sisapi.domain\Dtos\Permission\PermissionFilterDto.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.domain\Dtos\Permission\UpdatePermissionDto.cs" target="content\content\sisapi.domain\Dtos\Permission\UpdatePermissionDto.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.domain\Dtos\RolePermission\AssignPermissionToRoleDto.cs" target="content\content\sisapi.domain\Dtos\RolePermission\AssignPermissionToRoleDto.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.domain\Dtos\RolePermission\RolePermissionDto.cs" target="content\content\sisapi.domain\Dtos\RolePermission\RolePermissionDto.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.domain\Dtos\Role\CreateRoleDto.cs" target="content\content\sisapi.domain\Dtos\Role\CreateRoleDto.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.domain\Dtos\Role\RoleDto.cs" target="content\content\sisapi.domain\Dtos\Role\RoleDto.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.domain\Dtos\Role\RoleFilterDto.cs" target="content\content\sisapi.domain\Dtos\Role\RoleFilterDto.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.domain\Dtos\Role\UpdateRoleDto.cs" target="content\content\sisapi.domain\Dtos\Role\UpdateRoleDto.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.domain\Dtos\User\CreateUserDto.cs" target="content\content\sisapi.domain\Dtos\User\CreateUserDto.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.domain\Dtos\User\UpdateUserDto.cs" target="content\content\sisapi.domain\Dtos\User\UpdateUserDto.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.domain\Dtos\User\UserDto.cs" target="content\content\sisapi.domain\Dtos\User\UserDto.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.domain\Dtos\User\UserFilterDto.cs" target="content\content\sisapi.domain\Dtos\User\UserFilterDto.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.domain\Entities\BaseEntity.cs" target="content\content\sisapi.domain\Entities\BaseEntity.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.domain\Entities\Company.cs" target="content\content\sisapi.domain\Entities\Company.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.domain\Entities\Permission.cs" target="content\content\sisapi.domain\Entities\Permission.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.domain\Entities\RefreshToken.cs" target="content\content\sisapi.domain\Entities\RefreshToken.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.domain\Entities\Role.cs" target="content\content\sisapi.domain\Entities\Role.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.domain\Entities\RolePermission.cs" target="content\content\sisapi.domain\Entities\RolePermission.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.domain\Entities\User.cs" target="content\content\sisapi.domain\Entities\User.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.domain\Entities\UserRole.cs" target="content\content\sisapi.domain\Entities\UserRole.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.domain\Enum\Module.cs" target="content\content\sisapi.domain\Enum\Module.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.domain\Enum\TypePermission.cs" target="content\content\sisapi.domain\Enum\TypePermission.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.domain\sisapi.domain.csproj" target="content\content\sisapi.domain\sisapi.domain.csproj" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.infrastructure\Authorization\DynamicPermissionFilter.cs" target="content\content\sisapi.infrastructure\Authorization\DynamicPermissionFilter.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.infrastructure\Authorization\PermissionAuthorizationHandler.cs" target="content\content\sisapi.infrastructure\Authorization\PermissionAuthorizationHandler.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.infrastructure\Authorization\PermissionPolicyProvider.cs" target="content\content\sisapi.infrastructure\Authorization\PermissionPolicyProvider.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.infrastructure\Authorization\PermissionRequirement.cs" target="content\content\sisapi.infrastructure\Authorization\PermissionRequirement.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.infrastructure\Authorization\RequirePermissionAttribute.cs" target="content\content\sisapi.infrastructure\Authorization\RequirePermissionAttribute.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.infrastructure\Context\Core\CoreDbContext.cs" target="content\content\sisapi.infrastructure\Context\Core\CoreDbContext.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.infrastructure\Context\Core\Migrations\20251208221544_Initial.cs" target="content\content\sisapi.infrastructure\Context\Core\Migrations\20251208221544_Initial.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.infrastructure\Context\Core\Migrations\20251208221544_Initial.Designer.cs" target="content\content\sisapi.infrastructure\Context\Core\Migrations\20251208221544_Initial.Designer.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.infrastructure\Context\Core\Migrations\20251209192133_AddCompanyAndUserUpdates.cs" target="content\content\sisapi.infrastructure\Context\Core\Migrations\20251209192133_AddCompanyAndUserUpdates.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.infrastructure\Context\Core\Migrations\20251209192133_AddCompanyAndUserUpdates.Designer.cs" target="content\content\sisapi.infrastructure\Context\Core\Migrations\20251209192133_AddCompanyAndUserUpdates.Designer.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.infrastructure\Context\Core\Migrations\CoreDbContextModelSnapshot.cs" target="content\content\sisapi.infrastructure\Context\Core\Migrations\CoreDbContextModelSnapshot.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.infrastructure\Context\Logs\LogDbContext.cs" target="content\content\sisapi.infrastructure\Context\Logs\LogDbContext.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.infrastructure\Services\DatabaseSeeder.cs" target="content\content\sisapi.infrastructure\Services\DatabaseSeeder.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.infrastructure\sisapi.infrastructure.csproj" target="content\content\sisapi.infrastructure\sisapi.infrastructure.csproj" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.sln" target="content\content\sisapi.sln" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi.sln.DotSettings.user" target="content\content\sisapi.sln.DotSettings.user" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi\appsettings.Development.json" target="content\content\sisapi\appsettings.Development.json" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi\appsettings.json" target="content\content\sisapi\appsettings.json" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi\Controllers\AuthController.cs" target="content\content\sisapi\Controllers\AuthController.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi\Controllers\CompanyController.cs" target="content\content\sisapi\Controllers\CompanyController.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi\Controllers\PermissionController.cs" target="content\content\sisapi\Controllers\PermissionController.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi\Controllers\RoleController.cs" target="content\content\sisapi\Controllers\RoleController.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi\Controllers\RolePermissionController.cs" target="content\content\sisapi\Controllers\RolePermissionController.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi\Controllers\UserController.cs" target="content\content\sisapi\Controllers\UserController.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi\Program.cs" target="content\content\sisapi\Program.cs" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi\Properties\launchSettings.json" target="content\content\sisapi\Properties\launchSettings.json" />
+    <file src="C:\Microcom\sisapi-template\content\sisapi\sisapi.csproj" target="content\content\sisapi\sisapi.csproj" />
+  </files>
+</package>

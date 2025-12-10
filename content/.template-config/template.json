@@ -1,0 +1,22 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "Your Name",
+  "classifications": [ "Web", "API", "Authentication" ],
+  "identity": "YourCompany.SisApi.Template",
+  "name": "SIS API with Auth and Access",
+  "shortName": "sisapi",
+  "tags": {
+    "language": "C#",
+    "type": "project"
+  },
+  "sourceName": "sisapi",
+  "preferNameDirectory": true,
+  "symbols": {
+    "namespace": {
+      "type": "parameter",
+      "datatype": "text",
+      "replaces": "sisapi",
+      "defaultValue": "MyApp"
+    }
+  }
+}
